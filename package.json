@@ -1,10 +1,10 @@
 {
   "name": "simple-rabbitmq-to-firehose",
-  "version": "0.0.3",
+  "version": "1.0.0",
   "description": "rabbitmq to firehose app",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
@@ -22,10 +22,11 @@
     "url": "https://github.com/cyrus000/simple-rabbitmq-to-firehose/issues"
   },
   "homepage": "https://github.com/cyrus000/simple-rabbitmq-to-firehose#readme",
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
-    "amqp": "0.2.6",
-    "async": "2.5.0",
-    "aws-sdk": "2.94.0",
-    "events": "1.1.1"
+    "@aws-sdk/client-firehose": "3.1181.0",
+    "amqplib": "2.4.3"
   }
 }
